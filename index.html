@@ -26,7 +26,6 @@
   --ink:#1A1A1A;
   --ink-2:#6B6B6B;
   --line:#E5E1DC;
-  --blue-brand:#1C3C81;
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px;
   --r1:4px; --r2:8px; --r3:999px;
   --serif:"Merriweather",Georgia,serif;
@@ -180,10 +179,6 @@ main{padding:var(--s4) var(--s4) 96px}
 .radios label{display:flex;align-items:center;gap:var(--s2);min-height:44px;font-size:14px}
 .radios input{width:20px;height:20px;accent-color:var(--forest)}
 .about p{margin:0 0 var(--s3);font-size:14px;line-height:1.6}
-.attrib{
-  margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line);
-  font:400 12px/1.6 var(--sans);color:var(--blue-brand);text-align:center;
-}
 .rail{
   display:none;position:fixed;top:30px;left:0;bottom:0;width:96px;z-index:40;
   background:var(--raised);border-right:1px solid var(--line);
@@ -261,10 +256,6 @@ main{padding:var(--s4) var(--s4) 96px}
       <h1 id="title" tabindex="-1">Home</h1>
     </div>
     <div id="screen"></div>
-    <footer class="attrib">
-      Harshil Musunuru &middot; Aditya Munish &middot; Advik Mahadev<br>
-      Panther Creek High School &middot; DECA BMOR 2026-27
-    </footer>
   </div>
 </main>
 
@@ -469,10 +460,11 @@ function screenPreferences(){
 function screenAbout(){
   return '' +
     '<div class="about card">' +
-      '<p>This is a demonstration prototype built by the StarCareRx DECA team to show the customer experience proposed in Pillar S of the S.T.A.R. Plan.</p>' +
+      '<p>This is a demonstration prototype showing the customer experience proposed in Pillar S of the S.T.A.R. Plan.</p>' +
       '<p>All patient names, prescriptions, orders, and point balances are fictional.</p>' +
       '<p>It is not connected to any pharmacy system and does not store personal information.</p>' +
       '<p>A production rollout would require pharmacy-system integration, privacy and security review, and applicable regulatory approval.</p>' +
+      '<p class="note">Created by students as a demonstration for a business research competition.</p>' +
     '</div>';
 }
 
